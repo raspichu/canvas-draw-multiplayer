@@ -1,3 +1,4 @@
+process.title = "canvasDrawMultiplayer";
 "use strict";
 const express = require("express");
 const app = express();
@@ -10,7 +11,7 @@ const io = require('socket.io')(server, {
 	}
 });
 
-const port = process.env.PORT || 8004;
+const port = process.env.PORT || 8080;
 
 app.set('view engine', 'ejs');
 

@@ -1,7 +1,7 @@
 {
-  "name": "randomizeran",
+  "name": "canvasDrawMultiplayer",
   "version": "0.5.0",
-  "description": "Just a page that randomice",
+  "description": "canvasDrawMultiplayer",
   "private": "true",
   "main": "server.js",
   "dependencies": {
